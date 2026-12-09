@@ -1,0 +1,12 @@
+# Student data - NEVER commit these (names, emails, matric numbers, phone numbers)
+*.csv
+*.xlsx
+output/
+
+# ...except the school score table, which has no personal info (must stay below *.csv)
+!data/school_scores.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
